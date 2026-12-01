@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.2</version>
+		<version>4.2.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
     <groupId>com.entropy-data</groupId>
@@ -13,11 +13,6 @@
 	<version>0.0.1-SNAPSHOT</version>
 	<name>entropy-data-connector-gcp</name>
 	<description>Entropy Data Connector for GCP Integration</description>
-
-	<!-- Transitive CVE fix. Remove once a Spring Boot release ships OpenTelemetry 1.67.0 or later. -->
-	<properties>
-		<opentelemetry.version>1.67.0</opentelemetry.version>
-	</properties>
 
 	<dependencies>
 
@@ -54,12 +49,6 @@
 
   <dependencyManagement>
     <dependencies>
-      <!-- Transitive CVE fix. Remove once the Google Cloud libraries bring Guava 33.7.2 or later. -->
-      <dependency>
-        <groupId>com.google.guava</groupId>
-        <artifactId>guava</artifactId>
-        <version>33.7.2-jre</version>
-      </dependency>
       <dependency>
         <groupId>com.google.cloud</groupId>
         <artifactId>libraries-bom</artifactId>
